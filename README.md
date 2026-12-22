@@ -20,3 +20,20 @@ The pipeline processes simulated fitness events, including:
 - **Incremental analytical aggregations** across the Gold layer.
 - **Batch loading** of historical reference data.
 - **Configurable execution modes** and data validation checks.
+
+## Project Structure
+
+```text
+azure-medallion-project/
+│
+├── README.md
+├── notebooks/
+│   ├── bronze.py
+│   ├── silver.py
+│   └── gold.py
+├── architecture/
+│   └── architecture.png
+└── sample_data/
+    └── sample_data
+```
+
